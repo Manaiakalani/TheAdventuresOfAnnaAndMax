@@ -1,8 +1,9 @@
-# 🏔️ The Adventures of Anna and Max
-
-A visual journey through nature's wonders: mountains, forests, and coastlines.
-
-![A polaroid of redwoods from the journal](docs/screenshot.png)
+<div align="center">
+  <img src="favicon.svg" alt="The Adventures of Anna and Max logo" width="96" />
+  <h1>🏔️ The Adventures of Anna and Max</h1>
+  <p><strong>A visual journey through nature's wonders: mountains, forests, and coastlines.</strong></p>
+  <img src="docs/screenshot.png" alt="A polaroid of redwoods from the journal" width="800" />
+</div>
 
 ## Stack
 
