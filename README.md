@@ -88,6 +88,18 @@ Run the checks locally with `npm test` and `npm run lint`.
 - **Analytics is production-side**: the page loads the Rybbit script from `analytics.manaiakalani.info`; remove the snippet if you fork the site and do not want that request.
 - **Static host assumptions**: headers, CSP, and 404 rewriting are configured for Azure Static Web Apps in `staticwebapp.config.json`; another host will ignore them unless configured equivalently.
 
+## Contributing
+
+Issues and pull requests are welcome — open an issue at
+[Manaiakalani/TheAdventuresOfAnnaAndMax/issues](https://github.com/Manaiakalani/TheAdventuresOfAnnaAndMax/issues).
+Before opening a PR, run `npm run lint` and `npm test` (see
+[Testing and CI](#testing-and-ci)); if you change CSS, JS, or images, run
+`npm run stamp` and commit the updated HTML.
+
+**Keywords:** nature photography, photo journal, photo gallery, mountains,
+forests, coastlines, accessible lightbox, static site, Azure Static Web Apps,
+Playwright, progressive web app.
+
 ## License
 
 [MIT](LICENSE)

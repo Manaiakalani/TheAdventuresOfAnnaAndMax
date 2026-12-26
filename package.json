@@ -14,14 +14,27 @@
     "type": "git",
     "url": "git+https://github.com/Manaiakalani/TheAdventuresOfAnnaAndMax.git"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "photography",
+    "photo-gallery",
+    "photo-journal",
+    "nature",
+    "nature-photography",
+    "outdoors",
+    "travel",
+    "static-site",
+    "vanilla-javascript",
+    "azure-static-web-apps",
+    "accessibility",
+    "playwright"
+  ],
+  "author": "The Adventures of Anna and Max",
   "license": "MIT",
   "type": "commonjs",
   "bugs": {
     "url": "https://github.com/Manaiakalani/TheAdventuresOfAnnaAndMax/issues"
   },
-  "homepage": "https://github.com/Manaiakalani/TheAdventuresOfAnnaAndMax#readme",
+  "homepage": "https://theadventuresofannaandmax.com/",
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "^1.66.1"
